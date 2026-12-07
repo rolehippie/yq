@@ -1,5 +1,29 @@
 # Changelog
 
+## [2.18.0](https://github.com/rolehippie/yq/compare/v2.17.1...v2.18.0) (2026-12-07)
+
+* automated release update [skip ci] ([e649994](https://github.com/rolehippie/yq/commit/e649994f6e45d5b832cd00250908cab931d684a6))
+* automated release update [skip ci] ([b77ca20](https://github.com/rolehippie/yq/commit/b77ca204fa2be747628ec903213f12300574022e))
+
+### Features
+
+* extend arch detection list to all available values ([dd74711](https://github.com/rolehippie/yq/commit/dd74711b31cb1e52dc04f2dc06717d466ea0b5cd))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.0 ([#115](https://github.com/rolehippie/yq/issues/115)) ([0cc62cb](https://github.com/rolehippie/yq/commit/0cc62cb0e813b7b93a9dcdf693025083e0482cbf))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#123](https://github.com/rolehippie/yq/issues/123)) ([71dc72c](https://github.com/rolehippie/yq/commit/71dc72c64caf9b87ac778156f0085c789a4fd5a7))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#119](https://github.com/rolehippie/yq/issues/119)) ([4d6b759](https://github.com/rolehippie/yq/commit/4d6b759c20ed8bbbf61e24cacace62ada432320b))
+* **mise:** update dependency pipx:ansible-lint to v26.11.0 ([#116](https://github.com/rolehippie/yq/issues/116)) ([abf2979](https://github.com/rolehippie/yq/commit/abf29797cefc204aa3c978e4811f7b9d85ee657e))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#120](https://github.com/rolehippie/yq/issues/120)) ([a4de98f](https://github.com/rolehippie/yq/commit/a4de98f5f51a8d1be3f71bae7b009a6452c95d3b))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#117](https://github.com/rolehippie/yq/issues/117)) ([0c4c171](https://github.com/rolehippie/yq/commit/0c4c1716fe35abc2e7748e3da5e5e114e8e95258))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#121](https://github.com/rolehippie/yq/issues/121)) ([012a960](https://github.com/rolehippie/yq/commit/012a960def9a986e3904ba87e5b2b89136ebe192))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#125](https://github.com/rolehippie/yq/issues/125)) ([6e92592](https://github.com/rolehippie/yq/commit/6e9259288ae977e3c29d333770aa0eacd0a6055a))
+* **mise:** update dependency prek to v0.5.11 ([#118](https://github.com/rolehippie/yq/issues/118)) ([58904c5](https://github.com/rolehippie/yq/commit/58904c5dba4cbc464c0c5a219088908d32de1e0b))
+* **mise:** update dependency prek to v0.5.12 ([#122](https://github.com/rolehippie/yq/issues/122)) ([68e8a85](https://github.com/rolehippie/yq/commit/68e8a8530c8447632f580a15aa9177efbda2de1b))
+* **mise:** update dependency prek to v0.6.0 ([#124](https://github.com/rolehippie/yq/issues/124)) ([fce72e5](https://github.com/rolehippie/yq/commit/fce72e59dfef2f405fcb0a2486704e4cb3cd6e29))
+* **mise:** update dependency prek to v0.6.1 ([#126](https://github.com/rolehippie/yq/issues/126)) ([8c60d6a](https://github.com/rolehippie/yq/commit/8c60d6aea0a73816b5010c8a7ea17e7e17ec0f1a))
+
 ## [2.17.1](https://github.com/rolehippie/yq/compare/v2.17.0...v2.17.1) (2026-11-16)
 
 * automated readme update [skip ci] ([bf6e873](https://github.com/rolehippie/yq/commit/bf6e8734fe507213201927c6eb6d5cb17b55f989))
