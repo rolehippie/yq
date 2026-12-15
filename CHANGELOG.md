@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.19.0](https://github.com/rolehippie/yq/compare/v2.18.0...v2.19.0) (2026-12-15)
+
+* automated readme update [skip ci] ([3f7642d](https://github.com/rolehippie/yq/commit/3f7642d149a0d0131344346790944b91c731c811))
+
+### Dependencies
+
+* **minor:** update dependency mikefarah/yq to v4.55.1 ([#127](https://github.com/rolehippie/yq/issues/127)) ([4cd4383](https://github.com/rolehippie/yq/commit/4cd4383746b7bbac311dac82accce7d38f462466))
+
 ## [2.18.0](https://github.com/rolehippie/yq/compare/v2.17.1...v2.18.0) (2026-12-07)
 
 * automated release update [skip ci] ([e649994](https://github.com/rolehippie/yq/commit/e649994f6e45d5b832cd00250908cab931d684a6))
